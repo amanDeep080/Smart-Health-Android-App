@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">स्मार्ट हेल्थ ट्रैकर</string>
+    <string name="dashboard_greeting_morning">सुप्रभात</string>
+    <string name="dashboard_greeting_afternoon">नमस्ते</string>
+    <string name="dashboard_greeting_evening">शुभ संध्या</string>
+    <string name="bp_normal">सामान्य</string>
+    <string name="sugar_normal">सामान्य</string>
+    <string name="emergency_sos">आपातकालीन सहायता</string>
+    <string name="export_pdf">हेल्थ रिपोर्ट एक्सपोर्ट करें</string>
+    <string name="ai_insight_title">एआई हेल्थ रिपोर्ट</string>
+</resources>

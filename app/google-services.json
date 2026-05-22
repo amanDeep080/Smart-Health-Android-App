@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "9908849561",
+    "project_id": "smarthealth-5fe2b",
+    "storage_bucket": "smarthealth-5fe2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:9908849561:android:e03456ae6fda6854406108",
+        "android_client_info": {
+          "package_name": "com.example.smarthealthtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChAOX_Asl4_4wTjUJO7BLDBpAnacge5lE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

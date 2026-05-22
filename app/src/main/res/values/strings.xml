@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Smart Health Tracker</string>
+    <string name="splash_tagline">Your Personal Health Companion</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="register_title">Create Account</string>
+    <string name="dashboard_greeting_morning">Good Morning</string>
+    <string name="dashboard_greeting_afternoon">Good Afternoon</string>
+    <string name="dashboard_greeting_evening">Good Evening</string>
+    <string name="bp_normal">Normal</string>
+    <string name="bp_elevated">Elevated</string>
+    <string name="bp_high_stage1">High Stage 1</string>
+    <string name="bp_high_stage2">High Stage 2</string>
+    <string name="sugar_normal">Normal</string>
+    <string name="sugar_prediabetic">Pre-Diabetic</string>
+    <string name="sugar_diabetic">Diabetic</string>
+    <string name="emergency_sos">Emergency SOS</string>
+    <string name="notification_medicine_title">Medicine Reminder</string>
+    <string name="notification_medicine_text">Time to take your medicine</string>
+    <string name="channel_medicine_name">Medicine Reminders</string>
+    <string name="channel_emergency_name">Emergency Alerts</string>
+    <string name="channel_health_name">Health Updates</string>
+    <string name="export_pdf">Export Health Report</string>
+    <string name="ai_insight_title">AI Health Insight</string>
+</resources>
